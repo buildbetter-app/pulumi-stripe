@@ -157,7 +157,7 @@ runs:
         java-version: ${{ env.JAVAVERSION }}
     - name: Setup Gradle
       if: inputs.sdk == 'java' || inputs.sdk == 'all'
-      uses: gradle/gradle-build-action@v2
+      uses: gradle/gradle-build-action@a8f75513eafdebd8141bd1cd4e30fcd194af8dfa # v2.12.0
       with:
         gradle-version: "7.6"
     - name: Download java SDK
@@ -179,7 +179,7 @@ runs:
     - name: Publish Java SDK
       if: inputs.sdk == 'java' || inputs.sdk == 'all'
       continue-on-error: true
-      uses: gradle/gradle-build-action@9b814496b50909128c6a52622b416c5ffa04db49
+      uses: gradle/gradle-build-action@a8f75513eafdebd8141bd1cd4e30fcd194af8dfa # v2.12.0
       with:
         arguments: publishToSonatype closeAndReleaseSonatypeStagingRepository
         build-root-directory: ./sdk/java
