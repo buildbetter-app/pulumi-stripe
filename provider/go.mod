@@ -2,7 +2,7 @@ module github.com/georgegebbett/pulumi-stripe/provider
 
 go 1.26.10
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 replace github.com/lukasaron/terraform-provider-stripe => github.com/lukasaron/terraform-provider-stripe v1.9.7-0.20250808042840-7d5ab3e47378
 
@@ -217,11 +217,11 @@ require (
 	go.opentelemetry.io/proto/otlp v1.11.1 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/crypto/openpgp v0.1.0-deprecated // indirect
 	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
